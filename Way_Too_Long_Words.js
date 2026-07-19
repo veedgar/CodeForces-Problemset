@@ -17,6 +17,11 @@ Print n lines. The i-th line should contain the result of replacing of the i-th 
 
 // -----------------------------------------------------------------------------------------------------
 
+"use strict";
+
+const fs = require('fs');
+const input = fs.readFileSync(0, 'utf-8').trim();
+
 let strings = ["4", "word", "localization", "internalization", "pneumonoultramicroscopicsilicovolcanoconiosis"];
 
 function words(lista) {
